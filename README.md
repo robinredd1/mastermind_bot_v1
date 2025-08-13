@@ -1,1 +1,1 @@
-# mastermind_bot_v1
+Upload all files to a private GitHub repo. Import to Replit and press Run.
